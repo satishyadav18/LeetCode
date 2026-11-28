@@ -52,17 +52,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/satishyadav18/LeetCode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/satishyadav18/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/satishyadav18/LeetCode/tree/master/0344-reverse-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/satishyadav18/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/satishyadav18/LeetCode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/satishyadav18/LeetCode/tree/master/0242-valid-anagram) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/satishyadav18/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/satishyadav18/LeetCode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/satishyadav18/LeetCode/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/satishyadav18/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/satishyadav18/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/satishyadav18/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
