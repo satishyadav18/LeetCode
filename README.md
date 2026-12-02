@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/satishyadav18/LeetCode/tree/master/0049-group-anagrams) |
+| [0605-can-place-flowers](https://github.com/satishyadav18/LeetCode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/satishyadav18/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/satishyadav18/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/satishyadav18/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/satishyadav18/LeetCode/tree/master/0605-can-place-flowers) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/satishyadav18/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Dynamic Programming
 |  |
