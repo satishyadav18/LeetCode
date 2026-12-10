@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/satishyadav18/LeetCode/tree/master/0049-group-anagrams) |
+| [0283-move-zeroes](https://github.com/satishyadav18/LeetCode/tree/master/0283-move-zeroes) |
 | [0605-can-place-flowers](https://github.com/satishyadav18/LeetCode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/satishyadav18/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/satishyadav18/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/satishyadav18/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/satishyadav18/LeetCode/tree/master/0344-reverse-string) |
 ## String
 |  |
